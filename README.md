@@ -18,7 +18,7 @@ A dual-platform attendance analytics application featuring an interactive **Stre
 
 Both frontends share the same data models, advisor engine, and storage layer:
 
-```text
+text
 ai-attendance-tracker/
 ├── app.py              # Streamlit web application frontend
 ├── main.py             # Desktop GUI entry point and data-path resolver
@@ -29,7 +29,6 @@ ai-attendance-tracker/
 ├── build.py            # PyInstaller packaging script for standalone binaries
 ├── requirements.txt    # Python package dependencies
 └── README.md           # Project documentation
----
 
 ## Author
 
