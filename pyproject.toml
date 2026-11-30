@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "attendance-tracker-ai"
+version = "1.0.0"
+description = "Desktop GUI attendance tracker with AI risk scoring, anomaly detection, and what-if simulation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+[project.optional-dependencies]
+build = ["pyinstaller>=6.0"]
+[project.scripts]
+attendance-ai = "main:main"
+[tool.setuptools]
+py-modules = ["main", "models", "ai_advisor", "storage", "ui"]
