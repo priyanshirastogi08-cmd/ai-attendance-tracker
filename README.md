@@ -1,4 +1,5 @@
 # AI Attendance Tracker
+**[Live Web Demo](https://ai-attendance-tracker-9j2ou68hk8yc822n5dcyzq.streamlit.app/)**
 
 A dual-platform attendance analytics application featuring an interactive **Streamlit web interface** and a standalone **Tkinter desktop GUI**. Built on a shared core engine, the application monitors subject-level attendance, computes exact skip buffers and recovery thresholds, evaluates risk tiers, and runs what-if attendance projections.
 
